@@ -23,6 +23,8 @@ DEFAULT_HONORIFICS = {
 PLACEHOLDER_TOKENS = {
     "hr", "hiring", "team", "admin", "info", "contact",
     "recruitment", "support", "office", "manager", "friend",
+    "talent", "acquisition", "careers", "people", "human",
+    "resources", "recruiter", "recruiters", "staffing", "campus",
     "na", "n/a", "none", "null", "unknown", "-", ".",
 }
 

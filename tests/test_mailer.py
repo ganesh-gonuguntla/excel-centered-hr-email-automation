@@ -293,6 +293,8 @@ class TestExtractFirstName:
 
     def test_placeholder_hr(self):
         assert extract_first_name("HR") is None
+        assert extract_first_name("Talent Acquisition Team") is None
+        assert extract_first_name("Careers Team") is None
 
     def test_placeholder_friend(self):
         # "Friend Friend" - both tokens are placeholder words, falls back to None
