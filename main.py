@@ -406,10 +406,12 @@ def run(
                 progress.update(task, advance=1)
                 continue
 
-            # Determine if resume should be attached (score 3-5)
+            # Determine if resume should be attached (score 3-5, or default if no score column)
             score = get_score_for_row(row, df.columns)
             attach_resume = False
             if score is not None and score >= 3:
+                attach_resume = True
+            elif score is None and bool(profile.get("resume_path")):
                 attach_resume = True
 
             # Send
@@ -498,7 +500,7 @@ def preview(
 
         score = get_score_for_row(row, df.columns)
         attach_note = ""
-        if score is not None and score >= 3:
+        if (score is not None and score >= 3) or (score is None and bool(profile.get("resume_path"))):
             attach_note = " [📎 Resume attached]"
 
         console.print(Panel(

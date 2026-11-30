@@ -10,9 +10,9 @@ smtp:
 
 # Sending behavior
 sending:
-  delay_range: [25, 60]     # Random delay between sends (seconds)
-  daily_cap: 100            # Max emails per day (Gmail personal: stay under 500)
-  max_retries: 2            # Retry transient errors up to N times
+  delay_range: [5, 10]     # Random delay between sends (seconds)
+  daily_cap: 250            # Max emails per day (Gmail personal: stay under 500)
+  max_retries: 1            # Retry transient errors up to N times
 
 # Column mapping (customize if your Excel has different header names)
 # Maps canonical name -> your column header

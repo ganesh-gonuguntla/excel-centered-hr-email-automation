@@ -2,7 +2,7 @@
 
 I’m {{sender_name}}, a {{degree}} student at {{college}} graduating in {{graduation_year}}, reaching out to see if {{company}} has openings for AI/ML or full-stack software interns.
 
-I’ve worked on projects across AI and full-stack development—including MedGaurd, a graph-backed medical AI assistant—and I’m eager to contribute to {{company}}'s engineering work while learning from your team.
+{% if certifications %}As an {{certifications}}, I{% else %}I{% endif %}’ve worked on projects across AI and full-stack development—including MedGaurd, a graph-backed medical AI assistant—and I’m eager to contribute to {{company}}'s engineering work while learning from your team.
 
 If you have any upcoming internship cycles or could point me toward the right engineering team or hiring process, I’d really appreciate a brief chat. My resume is attached, along with my work below:
 {% if linkedin %}

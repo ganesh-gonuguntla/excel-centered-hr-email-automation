@@ -22,6 +22,7 @@ resume_path: "resume.pdf"               # Path to your resume PDF
                                          # Intern Interest Score >= 3
 
 internship_interest: "AI/ML or full-stack software development"
+certifications: ""                      # Optional: e.g. "Oracle Certified Java SE 17 Developer"
 
 skills:
   - "Python"

@@ -191,6 +191,7 @@ class EmailPersonalizer:
             "github": self.profile.get("github", ""),
             "portfolio": self.profile.get("portfolio", ""),
             "internship_interest": self.profile.get("internship_interest", ""),
+            "certifications": self.profile.get("certifications", ""),
             "skills": self.skills_str,
             "highlight_project": self.profile.get("highlight_project", ""),
         }
